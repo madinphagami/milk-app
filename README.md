@@ -1,6 +1,6 @@
 # Daily Dairy - Collector Site
 
-A simple Next.js website showcasing a personal collection of milk caps. Built with React, TypeScript, Tailwind CSS, and animated with Motion.
+A simple Next.js website showcasing a personal collection of milk caps. Built with React, TypeScript, Tailwind CSS, Lucide Icons and animated with Motion.
 
 ## Features
 
@@ -8,7 +8,10 @@ A simple Next.js website showcasing a personal collection of milk caps. Built wi
 - Animated milk cap images using scroll-based motion
 - Smooth scroll-to-top button
 - Navbar and footer with social links
-- Fully typed with TypeScript
+
+## Live Demo
+
+Check out the live site here: [Daily Dairy - Collector Site](https://milk-app-sepia.vercel.app/)
 
 ## Getting Started
 
