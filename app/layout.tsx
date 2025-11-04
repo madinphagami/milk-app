@@ -14,9 +14,9 @@ const robotoMono = Roboto_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "MILK CAP",
+  title: "Daily Dairy",
   description:
-    "Collector? This website template is for you. Easy grid layouts allow you to organize your collections into visual masterpieces. Show off your favorite objects.",
+    "This website collector template has easy grid layouts which allows you to organize your collections into visual masterpieces.",
 };
 
 export default function RootLayout({
